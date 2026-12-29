@@ -17,8 +17,8 @@ export function merge(a, b) {
   const out = { seen: {}, t: {} }, starts = [num(a.start), num(b.start)].filter(Boolean);
   out.start = starts.length ? Math.min(...starts) : Date.now();
   for (const s of [a.seen, b.seen]) if (isObj(s)) for (const k of Object.keys(s)) if (/^[a-z0-9]{1,12}$/.test(k)) out.seen[k] = 1;
-  for (const k of ['hs', 'b2', 'fg', 'hu']) { const v = Math.max(num(a[k]), num(b[k])); if (v) out[k] = v; }
-  for (const k of ['sa', 'bi', 'g2']) {
+  for (const k of ['hs', 'b2', 'fg', 'hu', 'ds', 'lr', 'ar', 'be']) { const v = Math.max(num(a[k]), num(b[k])); if (v) out[k] = v; }
+  for (const k of ['sa', 'bi', 'g2', 'su']) {
     const ta = num(a.t?.[k]), tb = num(b.t?.[k]), from = isObj(b[k]) && (tb >= ta || !isObj(a[k])) ? b : a;
     if (isObj(from[k])) { out[k] = from[k]; out.t[k] = num(from.t?.[k]); }
   }

@@ -1,6 +1,6 @@
 # Dackeldecke
 
-Ein Gute-Besserung-Kästchen: Unter einer Patchworkdecke stecken 18 Überraschungen: Minispiele, Quizze und ein Dackel zum Anziehen, Streicheln und Füttern. Sechs sind sofort offen, danach kommt alle anderthalb Stunden eine dazu.
+Ein Gute-Besserung-Kästchen: Unter einer Patchworkdecke stecken 24 Überraschungen: Minispiele, Quizze und ein Dackel zum Anziehen, Streicheln und Füttern. Zwölf sind sofort offen, danach kommt alle anderthalb Stunden eine dazu.
 
 - `index.html`: die ganze Seite
 - `sw.js`: lässt sie auch ohne Internet starten
